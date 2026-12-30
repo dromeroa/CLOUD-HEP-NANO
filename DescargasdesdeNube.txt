@@ -10,6 +10,11 @@ chmod 777 /hepdata/David/cms_open_data_root/QCDptparaAutoencoder/63166
 
 docker run -i -t --rm -v /hepdata/David/cms_open_data_root/QCDptparaAutoencoder:/data -w /data docker.io/cernopendata/cernopendata-client download-files --recid 63166
 
+-### Si quieres limitar el numero de archivos, por ejemplo 100
+
+docker run -i -t --rm -v /hepdata/David/cms_open_data_root/QCDptparaAutoencoder:/data -w /data docker.io/cernopendata/cernopendata-client download-files --recid 63229 --filter-range 1-100 --verify
+
+
 
 donde 63166 es el numero del dataset
 
